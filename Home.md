@@ -8,4 +8,4 @@ Welcome to the micropython_fr8000 wiki!
 先使用一个最小的系统，执行到micropython的入口中，我改定义为py_main
 
 ## 编译
-使用标准的代码进行移植，将需要的文件从原厂的SDK包复制过来
+使用标准的代码进行移植，将需要的文件从原厂的SDK包复制过来。但碰到一个坑，在1.20时引入了QSTR，不在显式定义一个readline_hist。在这里忙活了一个下午，大约5个小时
